@@ -1,0 +1,22 @@
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.first,.second,.third,.fourth{
+    height: 200px;
+    width: 200px;
+    border: 10px solid black;
+    border-radius: 30%;
+    margin: 10px;
+}
+.first_line,.second_line{
+    display: flex;
+}
+.flash{
+    background-color: white !important;
+}
+.color{
+    background-color: red;
+}
